@@ -50,6 +50,7 @@
 		)
 		(capping no)
 		(filling no)
+		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -138,6 +139,19 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1b5be94c-03bd-48f4-a492-4a489afd6e4d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/053a6ad5-93d4-4863-a512-9a5a167f5b6b")
 		(sheetname "/")
@@ -149,7 +163,7 @@
 			)
 		)
 		(zone_connect 2)
-		(attr smd allow_missing_courtyard)
+		(attr smd exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
 		(net_tie_pad_groups "1,2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -427,6 +441,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C2286"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "411f347e-8070-4294-9ec8-e229156a5768")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/9f3278d5-f06f-46b5-8ce8-5092812c2607")
 		(sheetname "/")
@@ -637,6 +664,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C21120"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dfc93643-88ba-4e46-b6d1-e44d5064db9c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/835a731e-e501-41ca-8e55-140bfb460c21")
 		(sheetname "/")
@@ -779,6 +819,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C710403"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "638ebf03-549a-48da-82e4-ee189ecb0161")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1383,6 +1436,19 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "b03f5038-d760-46b7-bd60-63277ac5459c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C23182"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "03e3afc2-e73f-48f0-8067-af61f01f6464")
 			(effects
 				(font
 					(size 1 1)

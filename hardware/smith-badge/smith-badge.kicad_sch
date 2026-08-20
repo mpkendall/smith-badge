@@ -1431,9 +1431,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "053a6ad5-93d4-4863-a512-9a5a167f5b6b")
 		(property "Reference" "L1"
@@ -1480,6 +1480,17 @@
 		)
 		(property "Description" "Inductor"
 			(at 138.43 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 138.43 86.36 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1561,6 +1572,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 152.4 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21120"
 			(at 152.4 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -1740,6 +1762,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2286"
+			(at 168.91 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7131e9e0-e26a-46bc-bbac-abcb376b13e7")
 		)
@@ -1811,6 +1844,17 @@
 		)
 		(property "Description" "Resistor, small US symbol"
 			(at 161.29 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23182"
+			(at 161.29 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1970,6 +2014,17 @@
 			)
 		)
 		(property "Description" "NTAG I2C plus: NFC Forum T2T with I2C interface, password protection and energy harvesting"
+			(at 140.97 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C710403"
 			(at 140.97 97.79 0)
 			(hide yes)
 			(show_name no)
